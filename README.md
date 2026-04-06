@@ -4,7 +4,7 @@ Equity price simulation framework using Monte Carlo methods and geometric Browni
 # Price Path Simulation
 - Simulation of stock prices over a defined number of days
 - Multiple stochastic paths generated per run
-- Based on real, current market prices
+- Price simulation based on current market price
 # Path Analysis
 - Separation of positive and negative return paths
 - Average trajectory analysis across simulations
